@@ -8,6 +8,10 @@
 
 
     <style>
+      body{
+        background-color: whitesmoke;
+      }
+
     #enroll {
         text-align: center;
         color:rgb(55, 94, 112);
@@ -153,6 +157,43 @@
       border-radius: 10px;
       width: 60%;
     }
+            .container-form {
+            background-color: rgb(255, 255, 255, 0.9);
+            padding: 20px;
+            border-radius: 12px;
+            margin: auto;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .p-card {
+            background-color: #ffffff;
+            border: none;
+            padding: 18px;
+            box-shadow: rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .p-card:hover {
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+        }
+        .p-img {
+            width: 100%;
+            aspect-ratio: 0.75;
+            object-fit: cover;
+        }
+        .p-age {
+            color: #333333;
+            font-style: italic;
+        }
+        .button-nav {
+            background-color: #0e5a6d;
+            color: #ffffff;
+            font-size: 0.9rem;
+            padding: 12px 28px;
+            border-radius: 50rem;
+        }
+        .button-nav:hover {
+            background-color: #094250;
+            color: #ffffff;
+        }
 
 
     </style>
@@ -240,60 +281,81 @@
     </div>
 
     <br>
+               <section class="py-5">
+                <div class="container">
+                     <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5 g-4">
+                    <div class="col">
+                        <div class="card p-card h-100 text-center">
+                            <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/4069ea7e-83d6-4367-8825-71aa1ad6b88d/JUNIOR+HIGH+SCHOOL+PROGRAM+-+HERO+IMAGE+-+JAR_3329a.jpg" class="p-img mb-3" alt="Junior High School">
+                            <div class="card-body d-flex flex-column p-0">
+                                <h5>Courses</h5>
+                                <p class="p-age">Discover what programs we offer!</p>
+                                <div class="mt-auto">
+                                    <a href="page2.html" class="btn button-nav">Courses</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
 
-     <div class="row w-100 g-3 justify-content-center">
-
-            <div class="col-md-4">
-              <div class="card1 h-100 shadow border-0 p-3">
-                <div class="card-header mb-3">      
-                  <ul>
-                    <li class="redir">
-                     <h3 class="redir text-dark" href="page2.html">Courses</h3>
-                    </li>
-                </ul>
-                </div>
-              </div>
-            </div>
-
-            
-
-            <div class="col-md-4">
-              <div class="card2 h-100 shadow border-0 p-3">
-                <div class="card-header mb-3">      
-                    <h3>Enrollment</h3>
-                </div>
-              <ul>
-                <li>Racket</li>
-                <li>Shuttles</li>
-                <li>Net</li>
-                <li>Court shoes</li>
-              </ul>
-              </div>
-            </div>
 
             
-            
-            <div class="col-md-4">
-              <div class="card3 h-100 shadow border-0 p-3">
-                <div class="card-header mb-3">      
-                    <h3>Contact Us</h3>
-                </div>
 
-              </div>
-            </div>
-        
-            </div>
+                    <div class="col">
+                        <div class="card p-card h-100 text-center">
+                            <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/48d1c8ef-6412-4b7b-81fe-a50d7f1189d6/Casa+-+Admission+Requirements" class="p-img mb-3" alt="Junior High School">
+                            <div class="card-body d-flex flex-column p-0">
+                                <h5>Enroll Now</h5>
+                                <p class="p-age">Enroll your child today!</p>
+                                <div class="mt-auto">
+                                    <a href="page3.html" class="btn button-nav">Enroll</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+            
+            
+                   <div class="col">
+                        <div class="card p-card h-100 text-center">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhvo_T5tVCEG_5AVF_aq1NK4L5cSBR2UHLdTdrGcNvXicTO8b7_lNUUa8&s=10" class="p-img mb-3" alt="Junior High School">
+                            <div class="card-body d-flex flex-column p-0">
+                                <h5>Contact Us</h5>
+                                <p class="p-age">For any inquiries, contact us here!</p>
+                                <div class="mt-auto">
+                                    <a href="page4.html" class="btn button-nav">Contacts</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
 
             <br>
 
-            <div class="col-md-4">
-              <div class="card4 h-100 shadow border-0 p-3">
-                <div class="card-header mb-3">      
-                    <h3>About Us</h3>
-                </div>
+                    <div class="col">
+                        <div class="card p-card h-100 text-center">
+                            <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/bd21fe51-4035-4581-af3d-8e5ad73c641e/RAF09633.JPG" class="p-img mb-3" alt="Junior High School">
+                            <div class="card-body d-flex flex-column p-0">
+                                <h5>About Us</h5>
+                                <p class="p-age">Know all about our members!</p>
+                                <div class="mt-auto">
+                                    <a href="page5.html" class="btn button-nav">About</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
 
-              </div>
-            </div>
+                    <div class="col">
+                        <div class="card p-card h-100 text-center">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGGMCis2f1tvcNxaeBg0UeUqBUdh7bvSAFhg4PdcKuVtmSRO8Bb9psHCY&s=10" class="p-img mb-3" alt="Junior High School">
+                            <div class="card-body d-flex flex-column p-0">
+                                <h5>My Portal</h5>
+                                <p class="p-age">Enter our OB Digi Platform</p>
+                                <div class="mt-auto">
+                                    <a href="https://obmontessori.orangeapps.ph/landing/obmontessori/" class="btn button-nav">Portal</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
 
             <br>
 
